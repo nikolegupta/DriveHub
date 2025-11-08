@@ -1,0 +1,26 @@
+showroom_id,showroom_name,location,password
+SH001,AutoDrive India,Delhi,pass123
+SH002,CarNation Delhi,Delhi,pass123
+SH003,Mumbai Motors,Maharashtra,pass123
+SH004,Bangalore Wheels,Karnataka,pass123
+SH005,Chennai Cars,Tamil Nadu,pass123
+SH006,Pune Auto Hub,Maharashtra,pass123
+SH007,Kolkata Car Bazaar,West Bengal,pass123
+SH008,Hyderabad Drives,Telangana,pass123
+SH009,Gujarat Auto,Gujarat,pass123
+SH010,Rajasthan Royals Cars,Rajasthan,pass123
+SH011,Punjab Motors,Punjab,pass123
+SH012,Kerala Car World,Kerala,pass123
+SH013,UP Wheels,Uttar Pradesh,pass123
+SH014,Odisha Auto,Odisha,pass123
+SH015,Bihar Car Mart,Bihar,pass123
+SH016,Nagpur Auto,Maharashtra,pass123
+SH017,Indore Car Link,Madhya Pradesh,pass123
+SH018,Jaipur Motors,Rajasthan,pass123
+SH019,Lucknow Drives,Uttar Pradesh,pass123
+SH020,Patna Auto,Bihar,pass123
+SH021,Bhopal Car Sales,Madhya Pradesh,pass123
+SH022,Chandigarh Wheels,Chandigarh,pass123
+SH023,Surat Motors,Gujarat,pass123
+SH024,Goa Cars,Goa,pass123
+SH025,Shimla Auto,Himachal Pradesh,pass123
